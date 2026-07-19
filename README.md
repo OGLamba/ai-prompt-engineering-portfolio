@@ -1,2 +1,11 @@
-# ai-prompt-engineering-portfolio
-* Summarization prompts * Email writing prompts * Resume improvement prompts * Coding assistance prompts * Reasoning prompts * Prompt refinement (before vs. after) * Prompt evaluation notes
+ai-prompt-engineering-portfolio/
+│── README.md
+│── prompts/
+│     ├── email-prompts.md
+│     ├── resume-prompts.md
+│     ├── customer-support-prompts.md
+│     ├── reasoning-prompts.md
+│     └── summarization-prompts.md
+│── prompt-improvements/
+│     ├── before-after-1.md
+│     └── before-after-2.md
